@@ -15,6 +15,7 @@ import (
 	s3_upload_file "github.com/sikalabs/go-scripts/s3-upload-file/pkg/cmd"
 	telegram_send_message "github.com/sikalabs/go-scripts/telegram-send-message/pkg/cmd"
 	upload_sikalabs_bin "github.com/sikalabs/go-scripts/upload-sikalabs-bin/pkg/cmd"
+	vault_path_prefix_update "github.com/sikalabs/go-scripts/vault-path-prefix-update/pkg/cmd"
 	vault_secret_sync "github.com/sikalabs/go-scripts/vault-secret-sync/pkg/cmd"
 	yaml_to_keepass "github.com/sikalabs/go-scripts/yaml-to-keepass/pkg/cmd"
 	"github.com/spf13/cobra"
@@ -41,6 +42,7 @@ func init() {
 		s3_upload_file.Cmd,
 		telegram_send_message.Cmd,
 		upload_sikalabs_bin.Cmd,
+		vault_path_prefix_update.Cmd,
 		vault_secret_sync.Cmd,
 		yaml_to_keepass.Cmd,
 	)

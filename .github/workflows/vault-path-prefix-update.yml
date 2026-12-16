@@ -1,0 +1,17 @@
+name: vault-path-prefix-update
+
+on:
+  push:
+    paths:
+      - 'vault-path-prefix-update/**'
+  pull_request:
+    paths:
+      - 'vault-path-prefix-update/**'
+  workflow_dispatch:
+
+jobs:
+  vault-path-prefix-update:
+    uses: ./.github/workflows/_build-and-upload.yml
+    with:
+      module: vault-path-prefix-update
+    secrets: inherit
